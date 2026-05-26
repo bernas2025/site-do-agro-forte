@@ -1,0 +1,208 @@
+:root {
+    --primary: #1b4332; /* Verde Profundo */
+    --secondary: #74c69d; /* Verde Sustentável */
+    --accent: #d4a373; /* Tom de Terra/Colheita */
+    --dark: #081c15;
+    --light: #f8f9fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--dark);
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Refinado */
+header {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.8rem;
+    color: var(--primary);
+    letter-spacing: 1px;
+}
+
+.logo span { color: var(--secondary); }
+
+nav ul { display: flex; list-style: none; align-items: center; }
+
+nav ul li { margin-left: 35px; }
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.btn-nav {
+    background: var(--primary);
+    color: #fff !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* Hero Section Robusta */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-family: 'Oswald', sans-serif;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero p { font-size: 1.2rem; max-width: 600px; margin-bottom: 40px; opacity: 0.9; }
+
+.btn-primary {
+    background: var(--secondary);
+    color: var(--dark);
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-right: 15px;
+    border-radius: 4px;
+}
+
+/* Stats Section */
+.stats {
+    background: var(--primary);
+    padding: 60px 0;
+    color: #fff;
+    margin-top: -50px;
+    position: relative;
+    z-index: 10;
+}
+
+.grid-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+}
+
+.stat-item .number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    display: block;
+    color: var(--secondary);
+}
+
+/* Content Sections */
+.content-section { padding: 100px 0; }
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.image-block img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 20px 20px 0px var(--secondary);
+}
+
+.subtitle {
+    color: var(--secondary);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* ESG Cards */
+.esg-section { background: var(--light); padding: 100px 0; }
+
+.header-center { text-align: center; margin-bottom: 60px; }
+
+.esg-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.esg-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.esg-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+
+.esg-card .icon { font-size: 3rem; margin-bottom: 20px; }
+
+/* Footer */
+footer { background: var(--dark); color: #fff; padding: 80px 0 20px; }
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 100px;
+    margin-bottom: 50px;
+}
+
+.footer-newsletter input {
+    padding: 12px;
+    border: none;
+    width: 70%;
+    border-radius: 4px 0 0 4px;
+}
+
+.footer-newsletter button {
+    padding: 12px 20px;
+    background: var(--secondary);
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    border-top: 1px solid #2d312f;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+/*
